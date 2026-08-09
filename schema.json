@@ -1,0 +1,58 @@
+{
+  "dataset_name": "Supply Chain Logistics",
+  "version": "1.0.0",
+  "created": "2026-08-09T18:11:19.504509Z",
+  "total_records": 1200,
+  "fields": [
+    {
+      "name": "shipment_id",
+      "type": "str",
+      "example": "SHP-00001"
+    },
+    {
+      "name": "origin_city",
+      "type": "str",
+      "example": "Tucson"
+    },
+    {
+      "name": "destination_city",
+      "type": "str",
+      "example": "Albuquerque"
+    },
+    {
+      "name": "carrier",
+      "type": "str",
+      "example": "Old Dominion"
+    },
+    {
+      "name": "distance_miles",
+      "type": "int",
+      "example": 379
+    },
+    {
+      "name": "weather_conditions",
+      "type": "str",
+      "example": "Rain"
+    },
+    {
+      "name": "delay_hours",
+      "type": "int",
+      "example": 11
+    },
+    {
+      "name": "shipping_cost",
+      "type": "float",
+      "example": 60.2
+    },
+    {
+      "name": "delivery_status",
+      "type": "str",
+      "example": "Late"
+    },
+    {
+      "name": "shipment_date",
+      "type": "str",
+      "example": "2026-08-05"
+    }
+  ]
+}
